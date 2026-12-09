@@ -64,7 +64,7 @@ everything is arranged vertically in one merged printable body (`~152.1 x 150 mm
 ## links & files
 * **onshape document (all original CAD & feature history):** https://cad.onshape.com/documents/ac52588e4772ac24bda94688/w/fd6abf1c60b54b968ae4d34f/e/f29a6cca8404a38cbf456f0e
 * **cad export files:** `Merbl.stl` (for 3d printing) and `Merbl.step` (for universal cad editing) are saved in this repo.
-* **3d printing quote:** Print Legion (`#printing-legion` / https://printlegion.hackclub.com/) — 140g PLA ($7.00 print + $2.50 shipping = $9.50 total, see `BOM.csv`).
+* **3d printing quote:** Print Legion (`#printing-legion` / https://hackclub.slack.com/archives/C083P4FJM46/p1796832781954039) — 140g PLA ($7.00 print + $2.00 shipping = $9.00 total, see `BOM.csv`).
 
 ---
 
@@ -74,4 +74,4 @@ So well tbh JUST EVERYTHING BROKE AND I WASTED LOT'S OF HRS AND IN THE END ENEDE
 so first of all i waked up all night today so i am sleepy if this readme doesn't apper good or there is any error just inform me i will eidt it (I have made time laspes of everything too !!! tho i named them like a boring old man !!!)
 
 ### Update after review (exams + grounded 💀)
-okay quick honest update!! i have my exams going on rn AND i literally got grounded so i couldn't sit on my pc and redo everything in onshape again 😭😭 everything i actually built from scratch myself (the straw hat base, the track, the funnel, the pillars, the 10mm hole fix, all my sketches/sweeps/revolves and timelapses) is right there in the [onshape link](https://cad.onshape.com/documents/ac52588e4772ac24bda94688/w/fd6abf1c60b54b968ae4d34f/e/f29a6cca8404a38cbf456f0e) and `JOURNAL.md`! for the very final cleanup touches so `Merbl.step` / `Merbl.stl` actually pass review and print properly (shortening the track end, adding the funnel rim wall + 45° cone + clearance underneath, flattening the base bottom, and adding extra support pillars), i used AI locally to edit the exported files and switched the BOM quote to Print Legion (`$9.50` total). hope that's chill!!
+okay quick honest update!! i have my exams going on rn AND i literally got grounded so i couldn't sit on my pc and redo everything in onshape again 😭😭 everything i actually built from scratch myself (the straw hat base, the track, the funnel, the pillars, the 10mm hole fix, all my sketches/sweeps/revolves and timelapses) is right there in the [onshape link](https://cad.onshape.com/documents/ac52588e4772ac24bda94688/w/fd6abf1c60b54b968ae4d34f/e/f29a6cca8404a38cbf456f0e) and `JOURNAL.md`! for the very final cleanup touches so `Merbl.step` / `Merbl.stl` actually pass review and print properly (shortening the track end, adding the funnel rim wall + 45° cone + clearance underneath, flattening the base bottom, and adding extra support pillars), i used AI locally to edit the exported files and switched the BOM quote to Print Legion (`$9.00` total — `$7.00` print + `$2.00` shipping). hope that's chill!!
